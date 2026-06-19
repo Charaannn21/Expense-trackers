@@ -1,0 +1,54 @@
+.theme-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #6366f1;
+  color: white;
+  font-weight: bold;
+}
+
+/* Page */
+
+body.dark-mode {
+  background: #0f172a;
+}
+
+body.dark-mode .app {
+  background: #0f172a;
+  color: white;
+}
+
+/* Cards */
+
+body.dark-mode .summary-card,
+body.dark-mode .expense-card,
+body.dark-mode .expense-form,
+body.dark-mode .top-section {
+  background: #1e293b;
+  color: white;
+}
+
+/* Inputs */
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode .search {
+  background: #334155;
+  color: white;
+  border: 1px solid #475569;
+}
+
+/* Text */
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode label {
+  color: white;
+}
